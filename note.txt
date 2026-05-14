@@ -1,0 +1,67 @@
+1. Typescript is superset of Javascript which contains all features available in Javascript, in addition to that it have types, interfaces, and compile time errors.
+
+2. Less error in run time compared to javascript, 
+
+3. Code written in typescript it will compiled to javascript may be called as transpiled.
+
+4. difference between typescript & javascript like the extensions .ts or .tsx,
+
+5. All about Type safety - nothing else, Js allows some odd behaviour like 2 + "2" = 22
+   but here we cannot add string and int and output will be 22.
+  null + 2  = 2 
+  undefined +5 = NaN
+
+Undefined - A variable exists, but it does not have a value yet.
+
+But when JavaScript tries to use undefined in a math operation, it converts it into a number first.
+
+then it will throws the NaN as output,
+
+
+
+6. Static Checking is present in TS, but not in JS.
+Syntax is being analysed by IDE, so easily find the error during writing itself, 
+
+Trying to create an Object but it is not present anywhere inside that project, so Object creation will be not allowed here.
+
+Analyse the code as we type, That's it
+
+7. Misheard concept that TS is low code than the JS but it actually reversed one TS is more code when compared to JS.  
+
+8. Extension used here .ts & .tsx TS --> Compiled or Transpiled to JS 
+
+9. Typescript is just a layer of JavaScript.
+
+10. typescriptlang.org website for compile the code and run the code.
+
+11. let user = {name: "Naveen", age: 10 }
+     let email = user.email   /// email not availabe throws error in TS but not in JS.
+
+let numberOne = 3;
+  let numberTwo = "3";
+
+12. It is development tool, not a standalone language like Java.
+
+13. Types: Numbers, string, Boolean, undefined, null, void, Object, Array, Tuples, ....
+
+14. Any --> also types Never --> Unknown also types,
+
+15. A function accepts 2 numbers
+
+16. syntax 
+
+  let variableName: type = value
+
+  let user: string = "Naveen"
+17. The most common primitive type in typescript - Number, string, boolean
+
+18. Objects in typescript --> 1.16.26 Objects
+
+
+
+
+
+
+
+
+
