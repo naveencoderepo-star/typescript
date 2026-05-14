@@ -58,6 +58,9 @@ let numberOne = 3;
 18. Objects in typescript --> 1.16.26 Objects
 
 
+19. Type alias - 1.25 
+
+
 
 
 
